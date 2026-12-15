@@ -8,7 +8,7 @@ Estudiante de la Universidad Técnica de Ambato, con proyectos académicos de an
 
 - **[Análisis de eficiencia de ventas](https://github.com/Josu-F1/Regresion-Logistica):** Implementé y evalué un modelo de regresión logística sobre 8.000 registros y 13 variables. Alcancé 96,65 % de exactitud en prueba; el proyecto incluye dashboard y reportes exportables a Excel.
 - **[Clasificación de dígitos MNIST](https://github.com/Josu-F1/Clasificacion_MNIST):** Comparé Árbol de Decisión, Random Forest y k-NN; Random Forest obtuvo 94,80 % de exactitud en 2.000 imágenes de prueba. Incluye matrices de confusión e informe.
-- **[Procesamiento de imágenes RGB](https://github.com/Josu-F1/Procesamineto_de_imagenes):** Implementé ecualización manual de histogramas por canal RGB y corrección gamma de luminosidad con NumPy.
+- **[Procesamiento de imágenes RGB](https://github.com/Josu-F1/Procesamiento_de_imagenes):** Implementé ecualización manual de histogramas por canal RGB y corrección gamma de luminosidad con NumPy.
 - **[Perceptrón](https://github.com/Josu-F1/Perceptron):** Implementé un clasificador perceptrón y visualicé su frontera de decisión en 2D con t-SNE.
 
 ## Habilidades
